@@ -19,8 +19,10 @@
         "Technical support",
         "Engineering"
       ],
-      "sourceUrl": "https://freshershunt.in/off-campus-drive-jobs/",
-      "applyUrl": "https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Pune/Support-engineer-Trainee_R-2026040810"
+      "sourceUrl": "https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Pune/Support-engineer-Trainee_R-2026040810",
+      "applyUrl": "https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/Pune/Support-engineer-Trainee_R-2026040810",
+      "description": "Hybrid support-engineering role in Pune for recent graduates. Responsibilities include troubleshooting digital services for global users, working with programming and SQL, monitoring production systems, documenting issues and supporting rotational shifts. The employer asks for a recent bachelor's graduate in Computer Science, IT or an equivalent field.",
+      "postedAt": "2026-11-28"
     },
     {
       "id": "shell-associate-engineer-cmms-chennai",
@@ -29,13 +31,15 @@
       "location": "Chennai, India",
       "market": "india",
       "type": "Full-time",
-      "experience": "Fresher",
+      "experience": "0–6 months",
       "skills": [
         "Maintenance systems",
         "CMMS"
       ],
-      "sourceUrl": "https://freshershunt.in/off-campus-drive-jobs/",
-      "applyUrl": "https://shell.wd3.myworkdayjobs.com/shellcareers/job/SHELL-CENTRE--CHENNAI/Associate-Engineer--Computerized-Maintenance-Management-System-_R215745"
+      "sourceUrl": "https://shell.wd3.myworkdayjobs.com/shellcareers/job/SHELL-CENTRE--CHENNAI/Associate-Engineer--Computerized-Maintenance-Management-System-_R215745",
+      "applyUrl": "https://shell.wd3.myworkdayjobs.com/shellcareers/job/SHELL-CENTRE--CHENNAI/Associate-Engineer--Computerized-Maintenance-Management-System-_R215745",
+      "description": "Chennai-based Associate Engineer role supporting computerized maintenance-management systems and engineering information. Work includes maintaining asset master data, engineering documents, document-control workflows and records. The employer explicitly accepts fresh graduates or candidates with up to six months of relevant experience.",
+      "postedAt": "2026-11-26"
     },
     {
       "id": "quantela-angular-developer-fresher-hyderabad",
@@ -52,8 +56,9 @@
         "CSS",
         "JavaScript"
       ],
-      "sourceUrl": "https://freshershunt.in/off-campus-drive-jobs/",
-      "applyUrl": "https://quantela-team.freshteam.com/jobs/Cns1ioUkggb3"
+      "sourceUrl": "https://quantela-team.freshteam.com/jobs/Cns1ioUkggb3",
+      "applyUrl": "https://quantela-team.freshteam.com/jobs/Cns1ioUkggb3",
+      "description": "Full-time fresher role in Hyderabad contributing to web applications for public-service and e-governance platforms. The employer seeks foundational knowledge of HTML, CSS, JavaScript, TypeScript and Angular, with awareness of REST APIs, JSON, Git and responsive web design."
     },
     {
       "id": "infineon-young-graduate-trainee-bengaluru",
@@ -173,7 +178,7 @@
       "location": "Gurugram, India",
       "market": "india",
       "type": "Internship",
-      "experience": "Fresher",
+      "experience": "6 months–1 year",
       "skills": [
         "Application security",
         "VAPT",
@@ -181,7 +186,8 @@
       ],
       "postedAt": "2026-11-29",
       "applyUrl": "https://infra360.keka.com/careers/jobdetails/148211",
-      "sourceUrl": "https://freshershunt.in/off-campus-drive-jobs/off-campus-drive/"
+      "sourceUrl": "https://infra360.keka.com/careers/jobdetails/148211",
+      "description": "Six-month onsite application-security internship in Gurugram. The employer requires 6 months to 1 year of practical cybersecurity, VAPT or application-security exposure through internships, projects or hands-on labs. Work includes vulnerability assessments, web and API testing, security reviews, retesting and technical reporting."
     },
     {
       "id": "conduent-benefits-administration-associate-i",
@@ -242,13 +248,17 @@
       "type": "Full-time",
       "experience": "0–1 years",
       "skills": [
-        "Healthcare",
-        "Analysis",
+        "Actuarial analysis",
+        "Insurance",
+        "Mathematics",
+        "Statistics",
+        "Excel",
         "Research"
       ],
-      "postedAt": "2026-11-29",
+      "postedAt": "2026-11-24",
       "applyUrl": "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30052271",
-      "sourceUrl": "https://freshershunt.in/off-campus-drive-jobs/off-campus-drive/"
+      "sourceUrl": "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30052271",
+      "description": "Hybrid full-time Analyst role in KPMG Global Services' Actuarial Services team in Bengaluru. Work includes analysing insurance claims data, identifying trends, building Excel-based actuarial tools, supporting reserve estimates and reviewing actuarial models. The employer specifies 0–1 years of insurance or finance experience and requires at least three actuarial exams, with CM2 mandatory."
     },
     {
       "id": "oracle-customer-service-analyst-support",
@@ -317,7 +327,8 @@
       ],
       "postedAt": "2026-11-29",
       "applyUrl": "https://21kschool.keka.com/careers/jobdetails/96794",
-      "sourceUrl": "https://freshershunt.in/off-campus-drive-jobs/off-campus-drive/"
+      "sourceUrl": "https://21kschool.keka.com/careers/jobdetails/96794",
+      "description": "Three-month onsite technology internship in Bengaluru for recent graduates. Work includes developing and maintaining frontend and backend features for 21K School's digital platforms, assisting with REST APIs and database queries, debugging, testing, documentation and Git-based collaboration."
     },
     {
       "id": "21k-school-software-qa-intern",
@@ -334,7 +345,8 @@
       ],
       "postedAt": "2026-11-29",
       "applyUrl": "https://21kschool.keka.com/careers/jobdetails/96792",
-      "sourceUrl": "https://freshershunt.in/off-campus-drive-jobs/off-campus-drive/"
+      "sourceUrl": "https://21kschool.keka.com/careers/jobdetails/96792",
+      "description": "Six-month onsite QA internship in Bengaluru for recent graduates. Responsibilities include preparing and running manual test cases, functional and regression testing, documenting defects, retesting fixes, supporting API testing and assisting with user-acceptance and release verification."
     },
     {
       "id": "21k-school-business-analyst-intern",
@@ -351,7 +363,8 @@
       ],
       "postedAt": "2026-11-29",
       "applyUrl": "https://21kschool.keka.com/careers/jobdetails/96795",
-      "sourceUrl": "https://freshershunt.in/off-campus-drive-jobs/off-campus-drive/"
+      "sourceUrl": "https://21kschool.keka.com/careers/jobdetails/96795",
+      "description": "Internship for recent graduates supporting business-requirement analysis and documentation for the technology delivery team. Tasks include gathering requirements, drafting user stories and acceptance criteria, maintaining trackers, supporting backlog refinement and UAT preparation, and coordinating with business and technology teams. The employer page does not specify a city."
     },
     {
       "id": "sids-farm-event-management-btl-intern",
@@ -411,7 +424,7 @@
       "location": "Bengaluru, India",
       "market": "india",
       "type": "Full-time",
-      "experience": "0–1 years",
+      "experience": "Up to 1 year preferred",
       "skills": [
         "GIS",
         "LiDAR",
@@ -419,7 +432,8 @@
       ],
       "postedAt": "2026-11-29",
       "applyUrl": "https://job-boards.greenhouse.io/woolpert/jobs/4467027009",
-      "sourceUrl": "https://freshershunt.in/off-campus-drive-jobs/off-campus-drive/"
+      "sourceUrl": "https://job-boards.greenhouse.io/woolpert/jobs/4467027009",
+      "description": "Bengaluru geospatial production role reviewing, classifying, editing and quality-checking topographic LiDAR point-cloud data. The employer prefers one year of GIS, LiDAR, remote-sensing or geospatial production experience, and also recognises internship, academic and project-based experience. Applicants must already have work authorisation in India."
     },
     {
       "id": "kotak-education-foundation-junior-application-analyst",
