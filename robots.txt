@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://1topstarai.github.io/topstar-ai-jobs/sitemap.xml
